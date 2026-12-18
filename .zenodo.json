@@ -1,0 +1,13 @@
+{
+  "title": "STET: keeping embedding-based curation decisions stable across bio-ontology releases",
+  "upload_type": "software",
+  "description": "STET keeps the ranked suggestions of ontology-embedding models stable across ontology releases. A sound reasoner fixes which new entailments must enter a list and which refuted candidates must leave; STET publishes the list closest to the deployed one within a tolerance eta of the retrained model's utility, solved exactly in O(n log n) per query. This archive contains the Python package, the scripts that build every benchmark from public Gene Ontology and FoodOn files, the per-run result files and the scripts that reproduce every number in the accompanying manuscript.",
+  "creators": [
+    {"name": "Nour, Redhwan", "affiliation": "Taibah University", "orcid": "0000-0002-6030-1505"},
+    {"name": "Noor, Adeeb", "affiliation": "King Abdulaziz University", "orcid": "0000-0002-8251-1853"}
+  ],
+  "license": "MIT",
+  "keywords": ["ontology embedding", "Gene Ontology", "FoodOn", "biocuration", "description logic", "EL++", "prediction churn", "model updates"],
+  "version": "1.0.0",
+  "access_right": "open"
+}
