@@ -1,0 +1,6 @@
+--data data/go_rel2.npz --model box2el --margin 0.02 --lr 0.005 --dim 200 --onto train --seed 1 --epochs 1000 --out runs2/go_rel2/box2el_big/e1_s1.pt
+--data data/go_rel2.npz --model box2el --margin 0.02 --lr 0.005 --dim 200 --onto upd --seed 0 --epochs 1000 --out runs2/go_rel2/box2el_big/cold_s0.pt
+--data data/go_rel2.npz --model box2el --margin 0.02 --lr 0.005 --dim 200 --onto train --seed 2 --epochs 1000 --out runs2/go_rel2/box2el_big/e1_s2.pt
+--data data/go_rel2.npz --model box2el --margin 0.02 --lr 0.005 --dim 200 --onto upd --seed 1 --epochs 1000 --out runs2/go_rel2/box2el_big/cold_s1.pt
+--data data/go_rel2.npz --model box2el --margin 0.02 --lr 0.005 --dim 200 --onto upd --seed 2 --epochs 1000 --out runs2/go_rel2/box2el_big/cold_s2.pt
+--data data/go_rel2.npz --model box2el --margin 0.02 --lr 0.005 --dim 100 --onto train --seed 1 --epochs 1000 --out runs2/go_rel2/box2el_e1000/e1_s1.pt

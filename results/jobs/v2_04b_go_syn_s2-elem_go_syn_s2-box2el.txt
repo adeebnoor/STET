@@ -1,0 +1,16 @@
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 200 --epochs 100 --init runs2/go_syn_s2/elem/e1_s0.pt --out runs2/go_syn_s2/elem/warm_s200.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 201 --epochs 100 --init runs2/go_syn_s2/elem/e1_s0.pt --out runs2/go_syn_s2/elem/warm_s201.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 202 --epochs 100 --init runs2/go_syn_s2/elem/e1_s0.pt --out runs2/go_syn_s2/elem/warm_s202.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 203 --epochs 100 --init runs2/go_syn_s2/elem/e1_s0.pt --out runs2/go_syn_s2/elem/warm_s203.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 204 --epochs 100 --init runs2/go_syn_s2/elem/e1_s0.pt --out runs2/go_syn_s2/elem/warm_s204.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 300 --epochs 100 --init runs2/go_syn_s2/elem/e1_s0.pt --prox 10 --out runs2/go_syn_s2/elem/prox_s300.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 301 --epochs 100 --init runs2/go_syn_s2/elem/e1_s0.pt --prox 10 --out runs2/go_syn_s2/elem/prox_s301.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 302 --epochs 100 --init runs2/go_syn_s2/elem/e1_s0.pt --prox 10 --out runs2/go_syn_s2/elem/prox_s302.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 200 --epochs 100 --init runs2/go_syn_s2/box2el/e1_s0.pt --out runs2/go_syn_s2/box2el/warm_s200.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 201 --epochs 100 --init runs2/go_syn_s2/box2el/e1_s0.pt --out runs2/go_syn_s2/box2el/warm_s201.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 202 --epochs 100 --init runs2/go_syn_s2/box2el/e1_s0.pt --out runs2/go_syn_s2/box2el/warm_s202.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 203 --epochs 100 --init runs2/go_syn_s2/box2el/e1_s0.pt --out runs2/go_syn_s2/box2el/warm_s203.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 204 --epochs 100 --init runs2/go_syn_s2/box2el/e1_s0.pt --out runs2/go_syn_s2/box2el/warm_s204.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 300 --epochs 100 --init runs2/go_syn_s2/box2el/e1_s0.pt --prox 10 --out runs2/go_syn_s2/box2el/prox_s300.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 301 --epochs 100 --init runs2/go_syn_s2/box2el/e1_s0.pt --prox 10 --out runs2/go_syn_s2/box2el/prox_s301.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 302 --epochs 100 --init runs2/go_syn_s2/box2el/e1_s0.pt --prox 10 --out runs2/go_syn_s2/box2el/prox_s302.pt

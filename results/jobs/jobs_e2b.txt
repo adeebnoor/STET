@@ -1,0 +1,12 @@
+--model elem --reg 0.1 --onto upd --init runs/e1_elem_s0.pt --epochs 100 --seed 200 --out runs/e2_warm_s200.pt
+--model elem --reg 0.1 --onto upd --init runs/e1_elem_s0.pt --epochs 100 --seed 201 --out runs/e2_warm_s201.pt
+--model elem --reg 0.1 --onto upd --init runs/e1_elem_s0.pt --teacher runs/e1_elem_s0.pt --lam 10 --mask undet --epochs 100 --seed 600 --out runs/e2_wmdist_s600.pt
+--model elem --reg 0.1 --onto upd --init runs/e1_elem_s0.pt --teacher runs/e1_elem_s0.pt --lam 10 --mask undet --epochs 100 --seed 601 --out runs/e2_wmdist_s601.pt
+--model elem --reg 0.1 --onto upd --init runs/e1_elem_s0.pt --teacher runs/e1_elem_s0.pt --lam 10 --mask all --epochs 100 --seed 700 --out runs/e2_wgdist_s700.pt
+--model elem --reg 0.1 --onto upd --init runs/e1_elem_s0.pt --teacher runs/e1_elem_s0.pt --lam 10 --mask all --epochs 100 --seed 701 --out runs/e2_wgdist_s701.pt
+--model elem --reg 0.1 --onto upd --teacher runs/e1_elem_s0.pt --lam 10 --mask undet --epochs 300 --seed 400 --out runs/e2_mdist_s400.pt
+--model elem --reg 0.1 --onto upd --teacher runs/e1_elem_s0.pt --lam 10 --mask undet --epochs 300 --seed 401 --out runs/e2_mdist_s401.pt
+--model elem --reg 0.1 --onto upd --teacher runs/e1_elem_s0.pt --lam 10 --mask all --epochs 300 --seed 300 --out runs/e2_gdist_s300.pt
+--model elem --reg 0.1 --onto upd --teacher runs/e1_elem_s0.pt --lam 10 --mask all --epochs 300 --seed 301 --out runs/e2_gdist_s301.pt
+--model elem --reg 0.1 --onto upd --teacher runs/e1_elem_s0.pt --lam 10 --mask undet --lam-mode dual --onto-ref 0.125 --eps 0.05 --epochs 300 --seed 500 --out runs/e2_mdual_s500.pt
+--model elem --reg 0.1 --onto upd --teacher runs/e1_elem_s0.pt --lam 10 --mask undet --lam-mode dual --onto-ref 0.125 --eps 0.05 --epochs 300 --seed 501 --out runs/e2_mdual_s501.pt

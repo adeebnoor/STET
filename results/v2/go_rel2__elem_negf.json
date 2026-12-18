@@ -1,0 +1,993 @@
+{
+ "data": "go_rel2",
+ "model": "elem_negf",
+ "n_candidates": 36517,
+ "arms": {
+  "e1": 2,
+  "cold": 1
+ },
+ "e1_quality": {
+  "test": {
+   "MRR": {
+    "mean": 0.05412258013761913,
+    "sd": 0.0004627490712516391,
+    "n": 2
+   },
+   "H10": {
+    "mean": 0.104570100697134,
+    "sd": 0.004381761618506883,
+    "n": 2
+   },
+   "H100": {
+    "mean": 0.36463981409759877,
+    "sd": 0.0013693005057833765,
+    "n": 2
+   }
+  },
+  "valid": {
+   "MRR": {
+    "mean": 0.07434193096994451,
+    "sd": 0.0042468910027481975,
+    "n": 2
+   },
+   "H10": {
+    "mean": 0.13361921097770155,
+    "sd": 0.002183177025961903,
+    "n": 2
+   },
+   "H100": {
+    "mean": 0.42058319039451114,
+    "sd": 0.005336654952351301,
+    "n": 2
+   }
+  },
+  "deductive": {
+   "MRR": {
+    "mean": 0.1151828786625704,
+    "sd": 0.0033512452201686373,
+    "n": 2
+   },
+   "H10": {
+    "mean": 0.23725,
+    "sd": 0.0024748737341529184,
+    "n": 2
+   },
+   "H100": {
+    "mean": 0.7032499999999999,
+    "sd": 0.0024748737341528794,
+    "n": 2
+   }
+  }
+ },
+ "e1_floor": {
+  "J@1": {
+   "mean": 0.5580023594180102,
+   "sd": 0.0,
+   "n": 1
+  },
+  "J@10": {
+   "mean": 0.5455972465961033,
+   "sd": 0.0,
+   "n": 1
+  },
+  "J@100": {
+   "mean": 0.43012187312481576,
+   "sd": 0.0,
+   "n": 1
+  },
+  "any_change@10": {
+   "mean": 0.9996067636649626,
+   "sd": 0.0,
+   "n": 1
+  },
+  "turnover_entailed@10": {
+   "mean": 0.22980349344978165,
+   "sd": 0.0,
+   "n": 1
+  },
+  "turnover_undet@10": {
+   "mean": 0.42185778455801337,
+   "sd": 0.0,
+   "n": 1
+  },
+  "entailed_share@10": {
+   "mean": 0.07204089657884388,
+   "sd": 0.0,
+   "n": 1
+  },
+  "flip_rate_H10": {
+   "mean": 0.0766847405112316,
+   "sd": 0.0,
+   "n": 1
+  },
+  "abs_dH10": {
+   "mean": 0.006196746707978318,
+   "sd": 0.0,
+   "n": 1
+  }
+ },
+ "gauge_check": {
+  "transform": "rotation+translation",
+  "J@10_transformed_vs_original": 0.0
+ },
+ "procrustes": {
+  "raw": {
+   "mean": 1.4051403999328613,
+   "sd": 0.0,
+   "n": 1
+  },
+  "aligned": {
+   "mean": 0.8717570304870605,
+   "sd": 0.0,
+   "n": 1
+  }
+ },
+ "theorem2_orbits": {
+  "predicted_orbit_turnover_per_query": 0.0008028575173679382,
+  "observed_orbit_turnover_per_query": 0.00039323633503735744,
+  "all_turnover_per_query": 4.168698387731026,
+  "n_orbits": 1226,
+  "classes_in_orbits": 6304,
+  "note": "Theorem 2 predicts E[N](1-E[N]/m) per orbit under label-equivariant training; E[N] estimated from the e1 seeds."
+ },
+ "status_counts": {
+  "newly_entailed": 18,
+  "lost_entailment": 26,
+  "newly_refuted": 5165,
+  "refuted_O2": 389711
+ },
+ "n_new_entailed_pairs_on_queries": 18,
+ "theta1": {
+  "run": "runs2/go_rel2/elem_negf/e1_s0.pt",
+  "test_H10": 0.10147172734314484,
+  "uptake@10": 0.1111111111111111
+ },
+ "e2_arms": {
+  "cold": {
+   "test_MRR": {
+    "mean": 0.04897828056988836,
+    "sd": 0.0,
+    "n": 1
+   },
+   "test_H10": {
+    "mean": 0.09527498063516654,
+    "sd": 0.0,
+    "n": 1
+   },
+   "valid_MRR": {
+    "mean": 0.07725307684304515,
+    "sd": 0.0,
+    "n": 1
+   },
+   "deductive_MRR": {
+    "mean": 0.1252023657126628,
+    "sd": 0.0,
+    "n": 1
+   },
+   "onto_loss": {
+    "mean": 0.07475358322262764,
+    "sd": 0.0,
+    "n": 1
+   },
+   "J@10_vs_theta1": {
+    "mean": 0.5865185494444591,
+    "sd": 0.0,
+    "n": 1
+   },
+   "uptake@10": {
+    "mean": 0.5555555555555556,
+    "sd": 0.0,
+    "n": 1
+   }
+  }
+ },
+ "exact_vs_cplus": {
+  "cold": {
+   "0.0005": {
+    "n": 2543,
+    "same": 2543,
+    "new_exact": 2890,
+    "new_cplus": 2890
+   },
+   "0.002": {
+    "n": 2543,
+    "same": 2543,
+    "new_exact": 976,
+    "new_cplus": 976
+   },
+   "0.01": {
+    "n": 2543,
+    "same": 2543,
+    "new_exact": 240,
+    "new_cplus": 240
+   },
+   "0.05": {
+    "n": 2543,
+    "same": 2543,
+    "new_exact": 97,
+    "new_cplus": 97
+   }
+  }
+ },
+ "posthoc": {
+  "cold": {
+   "theta2": {
+    "J@10": {
+     "mean": 0.5865185494444591,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.09527498063516654,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.5555555555555556,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 124.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "ensemble": {
+    "J@10": {
+     "mean": 0.352260346874957,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.10921766072811774,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.16666666666666666,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 128.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "C_0.0005": {
+    "J@10": {
+     "mean": 0.15179254932496086,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.10573199070487994,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.4444444444444444,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 128.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "Cplus_0.0005": {
+    "J@10": {
+     "mean": 0.1518640468404222,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.10573199070487994,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 128.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "Exact_0.0005": {
+    "J@10": {
+     "mean": 0.1518640468404222,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.10573199070487994,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 128.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "C_0.002": {
+    "J@10": {
+     "mean": 0.05298331367161118,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.104570100697134,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.3333333333333333,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 122.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "Cplus_0.002": {
+    "J@10": {
+     "mean": 0.05327951766423672,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.104570100697134,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 122.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "Exact_0.002": {
+    "J@10": {
+     "mean": 0.05327951766423672,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.104570100697134,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 122.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "C_0.01": {
+    "J@10": {
+     "mean": 0.012357495109577253,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.10224632068164213,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.1111111111111111,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 123.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "Cplus_0.01": {
+    "J@10": {
+     "mean": 0.012835192795296957,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.10224632068164213,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 123.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "Exact_0.01": {
+    "J@10": {
+     "mean": 0.012835192795296957,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.10224632068164213,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 123.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "C_0.05": {
+    "J@10": {
+     "mean": 0.005037480234676692,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.1018590240123935,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.1111111111111111,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 123.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "Cplus_0.05": {
+    "J@10": {
+     "mean": 0.0055866754358577355,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.1018590240123935,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 123.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "Exact_0.05": {
+    "J@10": {
+     "mean": 0.0055866754358577355,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.1018590240123935,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 123.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "FreezeF": {
+    "J@10": {
+     "mean": 0.0005491952011810445,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.10147172734314484,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 123.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "Sticky_20": {
+    "J@10": {
+     "mean": 0.31652756930670317,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.10147172734314484,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 133.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "Sticky_50": {
+    "J@10": {
+     "mean": 0.1904369808916254,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.10689388071262587,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 131.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "Sticky_100": {
+    "J@10": {
+     "mean": 0.12549099056283838,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.104570100697134,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 125.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "ExactX_0.002": {
+    "J@10": {
+     "mean": 0.06134191011514666,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.104570100697134,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "ExactX_0.01": {
+    "J@10": {
+     "mean": 0.021244662470987635,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.10224632068164213,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 0.6111111111111112,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   },
+   "FreezeAllNew": {
+    "J@10": {
+     "mean": 0.000848323695354761,
+     "sd": 0.0,
+     "n": 1
+    },
+    "H10": {
+     "mean": 0.10147172734314484,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake@10": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_from_theta1_list": {
+     "mean": 0.05555555555555555,
+     "sd": 0.0,
+     "n": 1
+    },
+    "uptake_gain_other": {
+     "mean": 0.3888888888888889,
+     "sd": 0.0,
+     "n": 1
+    },
+    "newly_refuted_in_lists": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "n": 1
+    },
+    "refuted_in_lists": {
+     "mean": 123.0,
+     "sd": 0.0,
+     "n": 1
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "n_touched_classes": 7982,
+ "n_queries": 2543,
+ "share_queries_touched": 0.39520251671254425,
+ "touched": {
+  "n": 1005,
+  "floor_J10": 0.6657757428851647,
+  "cold_J10": 0.671617270420468,
+  "excess": 0.005841527535303315
+ },
+ "untouched": {
+  "n": 1538,
+  "floor_J10": 0.46118768313694986,
+  "cold_J10": 0.49223596772472117,
+  "excess": 0.031048284587771313
+ },
+ "diff_excess_touched_minus_untouched": -0.025206757052468127,
+ "perm_p_two_sided": 0.0
+}

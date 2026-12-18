@@ -1,0 +1,15 @@
+--model elem --reg 0.1 --onto train --seed 1 --epochs 300 --out runs/e1_elem_s1.pt
+--model elem --reg 0.1 --onto train --seed 2 --epochs 300 --out runs/e1_elem_s2.pt
+--model elem --reg 0.1 --onto train --seed 3 --epochs 300 --out runs/e1_elem_s3.pt
+--model elem --reg 0.1 --onto train --seed 4 --epochs 300 --out runs/e1_elem_s4.pt
+--model elem --reg 0.1 --onto train --seed 5 --epochs 300 --out runs/e1_elem_s5.pt
+--model elem --reg 0.1 --onto train --seed 6 --epochs 300 --out runs/e1_elem_s6.pt
+--model elem --reg 0.1 --onto train --seed 7 --epochs 300 --out runs/e1_elem_s7.pt
+--model elem --reg 0.1 --onto upd --seed 100 --epochs 300 --out runs/e2_cold_s100.pt
+--model elem --reg 0.1 --onto upd --seed 101 --epochs 300 --out runs/e2_cold_s101.pt
+--model elem --reg 0.1 --onto upd --seed 102 --epochs 300 --out runs/e2_cold_s102.pt
+--model elem --reg 0.1 --onto upd --seed 103 --epochs 300 --out runs/e2_cold_s103.pt
+--model elem --reg 0.1 --onto upd --seed 104 --epochs 300 --out runs/e2_cold_s104.pt
+--model elem --reg 0.1 --onto upd --seed 105 --epochs 300 --out runs/e2_cold_s105.pt
+--model elem --reg 0.1 --onto upd --seed 106 --epochs 300 --out runs/e2_cold_s106.pt
+--model elem --reg 0.1 --onto upd --seed 107 --epochs 300 --out runs/e2_cold_s107.pt

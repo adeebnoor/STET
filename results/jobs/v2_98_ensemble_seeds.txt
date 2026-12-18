@@ -1,0 +1,10 @@
+--data data/go_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 5 --epochs 300  --out runs2/go_syn_s0/elem/e1_s5.pt
+--data data/go_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 6 --epochs 300  --out runs2/go_syn_s0/elem/e1_s6.pt
+--data data/go_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 7 --epochs 300  --out runs2/go_syn_s0/elem/e1_s7.pt
+--data data/go_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 8 --epochs 300  --out runs2/go_syn_s0/elem/e1_s8.pt
+--data data/go_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 9 --epochs 300  --out runs2/go_syn_s0/elem/e1_s9.pt
+--data data/go_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 5 --epochs 300  --out runs2/go_syn_s0/box2el/e1_s5.pt
+--data data/go_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 6 --epochs 300  --out runs2/go_syn_s0/box2el/e1_s6.pt
+--data data/go_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 7 --epochs 300  --out runs2/go_syn_s0/box2el/e1_s7.pt
+--data data/go_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 8 --epochs 300  --out runs2/go_syn_s0/box2el/e1_s8.pt
+--data data/go_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 9 --epochs 300  --out runs2/go_syn_s0/box2el/e1_s9.pt

@@ -1,0 +1,15 @@
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto train --seed 0 --epochs 300 --out runs2/go_syn_s0/elbe/e1_s0.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 100 --epochs 300 --out runs2/go_syn_s0/elbe/cold_s100.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 101 --epochs 300 --out runs2/go_syn_s0/elbe/cold_s101.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 102 --epochs 300 --out runs2/go_syn_s0/elbe/cold_s102.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 103 --epochs 300 --out runs2/go_syn_s0/elbe/cold_s103.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 104 --epochs 300 --out runs2/go_syn_s0/elbe/cold_s104.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 0 --epochs 300 --out runs2/go_syn_s0/elbe/same_s0.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto train --seed 1 --epochs 300 --out runs2/go_syn_s0/elbe/e1_s1.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto train --seed 2 --epochs 300 --out runs2/go_syn_s0/elbe/e1_s2.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto train --seed 3 --epochs 300 --out runs2/go_syn_s0/elbe/e1_s3.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto train --seed 4 --epochs 300 --out runs2/go_syn_s0/elbe/e1_s4.pt
+--data data/go_rel2.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 0 --epochs 1000 --dim 200 --out runs2/go_rel2/box2el_big/e1_s0.pt
+--data data/go_rel2.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 1 --epochs 1000 --dim 200 --out runs2/go_rel2/box2el_big/e1_s1.pt
+--data data/go_rel2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 100 --epochs 1000 --dim 200 --out runs2/go_rel2/box2el_big/cold_s100.pt
+--data data/go_rel2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 101 --epochs 1000 --dim 200 --out runs2/go_rel2/box2el_big/cold_s101.pt

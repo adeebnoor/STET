@@ -1,0 +1,8 @@
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 200 --epochs 100 --init runs2/go_syn_s0/elbe/e1_s0.pt --out runs2/go_syn_s0/elbe/warm_s200.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 201 --epochs 100 --init runs2/go_syn_s0/elbe/e1_s0.pt --out runs2/go_syn_s0/elbe/warm_s201.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 202 --epochs 100 --init runs2/go_syn_s0/elbe/e1_s0.pt --out runs2/go_syn_s0/elbe/warm_s202.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 203 --epochs 100 --init runs2/go_syn_s0/elbe/e1_s0.pt --out runs2/go_syn_s0/elbe/warm_s203.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 204 --epochs 100 --init runs2/go_syn_s0/elbe/e1_s0.pt --out runs2/go_syn_s0/elbe/warm_s204.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 300 --epochs 100 --init runs2/go_syn_s0/elbe/e1_s0.pt --prox 10 --out runs2/go_syn_s0/elbe/prox_s300.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 301 --epochs 100 --init runs2/go_syn_s0/elbe/e1_s0.pt --prox 10 --out runs2/go_syn_s0/elbe/prox_s301.pt
+--data data/go_syn_s0.npz --model elbe --margin 0.1 --lr 0.01 --onto upd --seed 302 --epochs 100 --init runs2/go_syn_s0/elbe/e1_s0.pt --prox 10 --out runs2/go_syn_s0/elbe/prox_s302.pt

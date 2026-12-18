@@ -1,0 +1,10 @@
+--data data/go_synB.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --epochs 300 --onto train --seed 0 --out runs2/go_synB/elem/e1_s0.pt
+--data data/go_synB.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --epochs 300 --onto train --seed 1 --out runs2/go_synB/elem/e1_s1.pt
+--data data/go_synB.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --epochs 300 --onto upd --seed 100 --out runs2/go_synB/elem/cold_s100.pt
+--data data/go_synB.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --epochs 300 --onto upd --seed 101 --out runs2/go_synB/elem/cold_s101.pt
+--data data/go_synB.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --epochs 300 --onto upd --seed 102 --out runs2/go_synB/elem/cold_s102.pt
+--data data/go_synB.npz --model box2el --margin 0.02 --lr 0.005 --epochs 300 --onto train --seed 0 --out runs2/go_synB/box2el/e1_s0.pt
+--data data/go_synB.npz --model box2el --margin 0.02 --lr 0.005 --epochs 300 --onto train --seed 1 --out runs2/go_synB/box2el/e1_s1.pt
+--data data/go_synB.npz --model box2el --margin 0.02 --lr 0.005 --epochs 300 --onto upd --seed 100 --out runs2/go_synB/box2el/cold_s100.pt
+--data data/go_synB.npz --model box2el --margin 0.02 --lr 0.005 --epochs 300 --onto upd --seed 101 --out runs2/go_synB/box2el/cold_s101.pt
+--data data/go_synB.npz --model box2el --margin 0.02 --lr 0.005 --epochs 300 --onto upd --seed 102 --out runs2/go_synB/box2el/cold_s102.pt

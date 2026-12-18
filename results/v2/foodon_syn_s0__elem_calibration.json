@@ -1,0 +1,27 @@
+{
+ "n_e1_seeds": 5,
+ "n_configs": 120,
+ "share_p_below_0.05": 0.03333333333333333,
+ "share_p_below_0.01": 0.0,
+ "min_p": 0.047057361508,
+ "median_p": 0.7811257107915,
+ "phi_O2_J@10": {
+  "mean": 0.6341125342007439,
+  "sd": 0.033427432177725216,
+  "n_pairs": 10
+ },
+ "seed_permutation_test": {
+  "J@10": {
+   "observed": 0.013012274393840007,
+   "p_one_sided": 0.10317460317460317,
+   "n_assignments": 252,
+   "min_attainable_p": 0.007936507936507936
+  },
+  "flip_H10": {
+   "observed": 0.008125478194338176,
+   "p_one_sided": 0.007936507936507936,
+   "n_assignments": 252,
+   "min_attainable_p": 0.007936507936507936
+  }
+ }
+}

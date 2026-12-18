@@ -1,0 +1,66 @@
+--data data/foodon_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 0 --epochs 300 --out runs2/foodon_syn_s0/box2el/e1_s0.pt
+--data data/foodon_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 100 --epochs 300 --out runs2/foodon_syn_s0/box2el/cold_s100.pt
+--data data/foodon_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 101 --epochs 300 --out runs2/foodon_syn_s0/box2el/cold_s101.pt
+--data data/foodon_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 102 --epochs 300 --out runs2/foodon_syn_s0/box2el/cold_s102.pt
+--data data/foodon_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 103 --epochs 300 --out runs2/foodon_syn_s0/box2el/cold_s103.pt
+--data data/foodon_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 104 --epochs 300 --out runs2/foodon_syn_s0/box2el/cold_s104.pt
+--data data/foodon_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 0 --epochs 300 --out runs2/foodon_syn_s0/box2el/same_s0.pt
+--data data/foodon_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 1 --epochs 300 --out runs2/foodon_syn_s0/box2el/e1_s1.pt
+--data data/foodon_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 2 --epochs 300 --out runs2/foodon_syn_s0/box2el/e1_s2.pt
+--data data/foodon_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 3 --epochs 300 --out runs2/foodon_syn_s0/box2el/e1_s3.pt
+--data data/foodon_syn_s0.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 4 --epochs 300 --out runs2/foodon_syn_s0/box2el/e1_s4.pt
+--data data/go_syn_s1.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 0 --epochs 300 --out runs2/go_syn_s1/box2el/e1_s0.pt
+--data data/go_syn_s1.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 100 --epochs 300 --out runs2/go_syn_s1/box2el/cold_s100.pt
+--data data/go_syn_s1.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 101 --epochs 300 --out runs2/go_syn_s1/box2el/cold_s101.pt
+--data data/go_syn_s1.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 102 --epochs 300 --out runs2/go_syn_s1/box2el/cold_s102.pt
+--data data/go_syn_s1.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 103 --epochs 300 --out runs2/go_syn_s1/box2el/cold_s103.pt
+--data data/go_syn_s1.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 104 --epochs 300 --out runs2/go_syn_s1/box2el/cold_s104.pt
+--data data/go_syn_s1.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 0 --epochs 300 --out runs2/go_syn_s1/box2el/same_s0.pt
+--data data/go_syn_s1.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 1 --epochs 300 --out runs2/go_syn_s1/box2el/e1_s1.pt
+--data data/go_syn_s1.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 2 --epochs 300 --out runs2/go_syn_s1/box2el/e1_s2.pt
+--data data/go_syn_s1.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 3 --epochs 300 --out runs2/go_syn_s1/box2el/e1_s3.pt
+--data data/go_syn_s1.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 4 --epochs 300 --out runs2/go_syn_s1/box2el/e1_s4.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 0 --epochs 300 --out runs2/go_syn_s2/box2el/e1_s0.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 100 --epochs 300 --out runs2/go_syn_s2/box2el/cold_s100.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 101 --epochs 300 --out runs2/go_syn_s2/box2el/cold_s101.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 102 --epochs 300 --out runs2/go_syn_s2/box2el/cold_s102.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 103 --epochs 300 --out runs2/go_syn_s2/box2el/cold_s103.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 104 --epochs 300 --out runs2/go_syn_s2/box2el/cold_s104.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto upd --seed 0 --epochs 300 --out runs2/go_syn_s2/box2el/same_s0.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 1 --epochs 300 --out runs2/go_syn_s2/box2el/e1_s1.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 2 --epochs 300 --out runs2/go_syn_s2/box2el/e1_s2.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 3 --epochs 300 --out runs2/go_syn_s2/box2el/e1_s3.pt
+--data data/go_syn_s2.npz --model box2el --margin 0.02 --lr 0.005 --onto train --seed 4 --epochs 300 --out runs2/go_syn_s2/box2el/e1_s4.pt
+--data data/foodon_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 0 --epochs 300 --out runs2/foodon_syn_s0/elem/e1_s0.pt
+--data data/foodon_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 100 --epochs 300 --out runs2/foodon_syn_s0/elem/cold_s100.pt
+--data data/foodon_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 101 --epochs 300 --out runs2/foodon_syn_s0/elem/cold_s101.pt
+--data data/foodon_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 102 --epochs 300 --out runs2/foodon_syn_s0/elem/cold_s102.pt
+--data data/foodon_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 103 --epochs 300 --out runs2/foodon_syn_s0/elem/cold_s103.pt
+--data data/foodon_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 104 --epochs 300 --out runs2/foodon_syn_s0/elem/cold_s104.pt
+--data data/foodon_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 0 --epochs 300 --out runs2/foodon_syn_s0/elem/same_s0.pt
+--data data/foodon_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 1 --epochs 300 --out runs2/foodon_syn_s0/elem/e1_s1.pt
+--data data/foodon_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 2 --epochs 300 --out runs2/foodon_syn_s0/elem/e1_s2.pt
+--data data/foodon_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 3 --epochs 300 --out runs2/foodon_syn_s0/elem/e1_s3.pt
+--data data/foodon_syn_s0.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 4 --epochs 300 --out runs2/foodon_syn_s0/elem/e1_s4.pt
+--data data/go_syn_s1.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 0 --epochs 300 --out runs2/go_syn_s1/elem/e1_s0.pt
+--data data/go_syn_s1.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 100 --epochs 300 --out runs2/go_syn_s1/elem/cold_s100.pt
+--data data/go_syn_s1.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 101 --epochs 300 --out runs2/go_syn_s1/elem/cold_s101.pt
+--data data/go_syn_s1.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 102 --epochs 300 --out runs2/go_syn_s1/elem/cold_s102.pt
+--data data/go_syn_s1.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 103 --epochs 300 --out runs2/go_syn_s1/elem/cold_s103.pt
+--data data/go_syn_s1.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 104 --epochs 300 --out runs2/go_syn_s1/elem/cold_s104.pt
+--data data/go_syn_s1.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 0 --epochs 300 --out runs2/go_syn_s1/elem/same_s0.pt
+--data data/go_syn_s1.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 1 --epochs 300 --out runs2/go_syn_s1/elem/e1_s1.pt
+--data data/go_syn_s1.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 2 --epochs 300 --out runs2/go_syn_s1/elem/e1_s2.pt
+--data data/go_syn_s1.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 3 --epochs 300 --out runs2/go_syn_s1/elem/e1_s3.pt
+--data data/go_syn_s1.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 4 --epochs 300 --out runs2/go_syn_s1/elem/e1_s4.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 0 --epochs 300 --out runs2/go_syn_s2/elem/e1_s0.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 100 --epochs 300 --out runs2/go_syn_s2/elem/cold_s100.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 101 --epochs 300 --out runs2/go_syn_s2/elem/cold_s101.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 102 --epochs 300 --out runs2/go_syn_s2/elem/cold_s102.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 103 --epochs 300 --out runs2/go_syn_s2/elem/cold_s103.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 104 --epochs 300 --out runs2/go_syn_s2/elem/cold_s104.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto upd --seed 0 --epochs 300 --out runs2/go_syn_s2/elem/same_s0.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 1 --epochs 300 --out runs2/go_syn_s2/elem/e1_s1.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 2 --epochs 300 --out runs2/go_syn_s2/elem/e1_s2.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 3 --epochs 300 --out runs2/go_syn_s2/elem/e1_s3.pt
+--data data/go_syn_s2.npz --model elem --reg 0.1 --margin 0.1 --lr 0.01 --onto train --seed 4 --epochs 300 --out runs2/go_syn_s2/elem/e1_s4.pt

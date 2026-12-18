@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stet-onto"
+version = "0.2.0"
+description = "STET: status-aware minimum-churn updates for ontology-embedding suggestions"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Redhwan Nour"}, {name = "Adeeb Noor"}]
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+experiments = ["torch", "JPype1==1.7.1", "pykeen==1.11.1", "class-resolver==0.7.1", "scipy<1.16",
+               "scikit-learn", "networkx", "ridi-check", "ridi-audit"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["stet*"]
