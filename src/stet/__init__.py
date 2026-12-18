@@ -6,5 +6,5 @@ optional dependencies listed in pyproject.toml.
 """
 from .update import UpdateResult, percentile_utility, update, update_cplus
 
-__version__ = "0.2.0"
+__version__ = "1.0.0"
 __all__ = ["UpdateResult", "percentile_utility", "update", "update_cplus"]

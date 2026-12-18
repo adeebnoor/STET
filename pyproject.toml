@@ -4,18 +4,44 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "stet-onto"
-version = "0.2.0"
-description = "STET: status-aware minimum-churn updates for ontology-embedding suggestions"
+version = "1.0.0"
+description = "STET: keep embedding-based curation suggestions stable across bio-ontology releases"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
-authors = [{name = "Redhwan Nour"}, {name = "Adeeb Noor"}]
+authors = [{name = "Redhwan Nour", email = "rnour@taibahu.edu.sa"},
+           {name = "Adeeb Noor", email = "arnoor@kau.edu.sa"}]
+maintainers = [{name = "Adeeb Noor", email = "arnoor@kau.edu.sa"}]
+keywords = ["ontology", "ontology embedding", "Gene Ontology", "description logic", "EL++",
+            "biocuration", "model updates", "prediction churn", "knowledge graphs", "bioinformatics"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 dependencies = ["numpy>=1.23"]
+
+[project.urls]
+Homepage = "https://github.com/adeebnoor/STET"
+Documentation = "https://github.com/adeebnoor/STET/tree/main/docs"
+Issues = "https://github.com/adeebnoor/STET/issues"
+Changelog = "https://github.com/adeebnoor/STET/blob/main/CHANGELOG.md"
+
+[project.scripts]
+stet = "stet.cli:main"
 
 [project.optional-dependencies]
 experiments = ["torch", "JPype1==1.7.1", "pykeen==1.11.1", "class-resolver==0.7.1", "scipy<1.16",
                "scikit-learn", "networkx", "ridi-check", "ridi-audit"]
 test = ["pytest"]
+figures = ["matplotlib"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

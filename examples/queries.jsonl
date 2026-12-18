@@ -1,0 +1,2 @@
+{"query": "GO:Q1", "deployed": ["GO:C", "GO:D", "GO:F", "GO:E"], "scores": {"GO:A": 0.12, "GO:B": 0.15, "GO:C": 0.31, "GO:D": 0.33, "GO:E": 0.4, "GO:F": 0.52}, "mandatory": ["GO:A"], "forbidden": ["GO:F"]}
+{"query": "GO:Q2", "deployed": ["GO:B", "GO:E", "GO:A"], "scores": {"GO:A": 0.2, "GO:B": 0.25, "GO:C": 0.1, "GO:D": 0.45, "GO:E": 0.3}, "mandatory": [], "forbidden": []}

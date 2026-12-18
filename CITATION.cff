@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use STET, please cite it as below."
+title: "STET: keeping embedding-based curation decisions stable across bio-ontology releases"
+type: software
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/adeebnoor/STET"
+abstract: >-
+  STET keeps the ranked suggestions of ontology-embedding models stable across ontology releases.
+  A sound reasoner fixes which new entailments must enter a list and which refuted candidates must
+  leave; STET publishes the list closest to the deployed one within a tolerance eta of the retrained
+  model's utility, solved exactly in O(n log n) per query.
+keywords:
+  - ontology embedding
+  - Gene Ontology
+  - biocuration
+  - description logic
+  - model updates
+  - prediction churn
+authors:
+  - family-names: Nour
+    given-names: Redhwan
+    affiliation: "Taibah University"
+    orcid: "https://orcid.org/0000-0002-6030-1505"
+  - family-names: Noor
+    given-names: Adeeb
+    affiliation: "King Abdulaziz University"
+    orcid: "https://orcid.org/0000-0002-8251-1853"
+    email: arnoor@kau.edu.sa
