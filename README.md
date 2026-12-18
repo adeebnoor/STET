@@ -10,6 +10,7 @@
 <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-blue.svg">
 <a href="https://github.com/adeebnoor/STET/actions/workflows/tests.yml"><img alt="Tests" src="https://github.com/adeebnoor/STET/actions/workflows/tests.yml/badge.svg"></a>
 <img alt="Version 1.0.0" src="https://img.shields.io/badge/version-1.0.0-informative.svg">
+<a href="https://doi.org/10.5281/zenodo.25383690"><img alt="DOI 10.5281/zenodo.25383690" src="https://zenodo.org/badge/DOI/10.5281/zenodo.25383690.svg"></a>
 </p>
 
 Curators of the Gene Ontology (GO) and other bio-ontologies, and the annotation and function-prediction
@@ -210,7 +211,7 @@ docs/            method, API, command line, reproduction
 The paper is under review. Until it is published, please cite:
 
 > R. Nour and A. Noor. *STET: keeping embedding-based curation decisions stable across bio-ontology releases.*
-> Manuscript under review, 2026. Software: https://github.com/adeebnoor/STET
+> Manuscript under review, 2026. Software: STET v1.0.0, Zenodo, https://doi.org/10.5281/zenodo.25383690
 
 Machine-readable metadata is in [CITATION.cff](CITATION.cff); GitHub's "Cite this repository" button uses it.
 
